@@ -1,0 +1,8 @@
+import { Link } from 'react-router-dom'
+import { ArrowRight } from 'lucide-react'
+import PageHero from '../components/PageHero'
+import Seo from '../components/Seo'
+import { PageTransition, Reveal } from '../components/Motion'
+import { ServicesGrid, Industries } from '../sections/HomeSections'
+
+export default function Services() { return <PageTransition><Seo title="Staffing Services | Star Eleven Hospitality" description="Explore hospitality staffing, manpower supply, recruitment, housekeeping, facility support and workforce coordination services." /><PageHero eyebrow="Services" title="Workforce solutions for changing business needs.">Support spans hospitality staffing, general manpower, recruitment, temporary requirements and operational workforce coordination.</PageHero><section className="section-pad"><div className="container-shell"><Reveal className="mb-12 max-w-3xl"><h2 className="heading-2">Support tailored to role, workplace and timeline.</h2><p className="lead mt-5">Each requirement begins with a review of the roles, skills, headcount, location, schedule and engagement type. Final availability and deployment depend on mutually agreed terms and candidate suitability.</p></Reveal><ServicesGrid /></div></section><Industries /><section className="section-pad"><Reveal className="container-shell text-center"><h2 className="heading-2">Have a specific workforce requirement?</h2><p className="lead mx-auto mt-4 max-w-xl">Share the details needed to begin a focused requirement review.</p><Link to="/employers" className="btn-primary mt-7">Request Manpower <ArrowRight size={17} /></Link></Reveal></section></PageTransition> }

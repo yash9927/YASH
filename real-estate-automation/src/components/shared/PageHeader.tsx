@@ -1,0 +1,1 @@
+export const PageHeader = () => <div>PageHeader</div>;

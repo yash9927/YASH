@@ -1,0 +1,2 @@
+import { useState } from 'react'; import { ChevronDown } from 'lucide-react';
+export function FAQ({items}:{items:readonly (readonly [string,string])[]}){const [open,setOpen]=useState<number|null>(0);return <div className="faq">{items.map(([q,a],i)=><div className="faq-item" key={q}><h3><button aria-expanded={open===i} onClick={()=>setOpen(open===i?null:i)}>{q}<ChevronDown className={open===i?'rotate':''}/></button></h3>{open===i&&<div className="faq-answer"><p>{a}</p></div>}</div>)}</div>}

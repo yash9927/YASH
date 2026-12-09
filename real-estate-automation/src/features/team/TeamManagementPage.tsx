@@ -1,0 +1,1 @@
+export const TeamManagementPage = () => <div>Team Management page - coming soon</div>;

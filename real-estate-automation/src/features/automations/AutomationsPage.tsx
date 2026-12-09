@@ -1,0 +1,1 @@
+export const AutomationsPage = () => <div>Automations page - coming soon</div>;

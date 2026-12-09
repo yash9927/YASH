@@ -1,0 +1,1 @@
+export const LandingPage = () => <div>Landing page - coming soon</div>;

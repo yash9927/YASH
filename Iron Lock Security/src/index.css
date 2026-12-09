@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    min-width: 320px;
+    background: #ffffff;
+    color: #0a1224;
+    font-family: 'Manrope', 'Inter', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  body,
+  #root {
+    min-height: 100vh;
+  }
+
+  ::selection {
+    background: #1ca7e0;
+    color: #ffffff;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    margin: 0;
+    color: #0a1224;
+    font-family: 'Manrope', sans-serif;
+  }
+
+  p {
+    margin: 0;
+  }
+
+  button,
+  a {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  img {
+    display: block;
+    max-width: 100%;
+  }
+}
+
+@layer components {
+  .site-container {
+    @apply mx-auto w-full max-w-[1600px] px-5 sm:px-7 md:px-10 lg:px-12 xl:px-16;
+  }
+
+  .primary-button {
+    @apply inline-flex h-14 items-center justify-center gap-3 rounded-xl bg-brand-accent px-7 text-[15px] font-bold text-white transition-all duration-300 hover:bg-brand-accent-dark;
+  }
+
+  .secondary-button {
+    @apply inline-flex h-14 items-center justify-center gap-3 rounded-xl border border-slate-200 bg-white px-7 text-[15px] font-bold text-brand-dark transition-all duration-300 hover:border-brand-dark hover:bg-slate-50;
+  }
+}
+
+@layer utilities {
+  .hero-grid-pattern {
+    background-image: radial-gradient(circle at 1px 1px,
+        rgba(255, 255, 255, 0.12) 1px,
+        transparent 0);
+    background-size: 27px 27px;
+  }
+
+  .page-grid-pattern {
+    background-image: radial-gradient(circle at 1px 1px,
+        rgba(15, 35, 64, 0.07) 1px,
+        transparent 0);
+    background-size: 31px 31px;
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .hide-scrollbar {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

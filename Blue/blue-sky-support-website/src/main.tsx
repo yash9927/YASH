@@ -1,0 +1,7 @@
+import { StrictMode, Suspense, lazy } from 'react';
+import { createRoot } from 'react-dom/client';
+import { BrowserRouter, Route, Routes } from 'react-router-dom';
+import { Layout } from './components/layout/Layout';
+import './styles.css';
+const Home=lazy(()=>import('./pages/Home')); const About=lazy(()=>import('./pages/About')); const Services=lazy(()=>import('./pages/Services')); const Industries=lazy(()=>import('./pages/Industries')); const Employers=lazy(()=>import('./pages/Employers')); const Jobs=lazy(()=>import('./pages/Jobs')); const Contact=lazy(()=>import('./pages/Contact')); const Legal=lazy(()=>import('./pages/Legal')); const NotFound=lazy(()=>import('./pages/NotFound'));
+createRoot(document.getElementById('root')!).render(<StrictMode><BrowserRouter><Suspense fallback={<div className="route-loader" role="status">Loading…</div>}><Routes><Route element={<Layout/>}><Route path="/" element={<Home/>}/><Route path="/about" element={<About/>}/><Route path="/services" element={<Services/>}/><Route path="/industries" element={<Industries/>}/><Route path="/employers" element={<Employers/>}/><Route path="/jobs" element={<Jobs/>}/><Route path="/contact" element={<Contact/>}/><Route path="/privacy" element={<Legal type="privacy"/>}/><Route path="/terms" element={<Legal type="terms"/>}/><Route path="*" element={<NotFound/>}/></Route></Routes></Suspense></BrowserRouter></StrictMode>);

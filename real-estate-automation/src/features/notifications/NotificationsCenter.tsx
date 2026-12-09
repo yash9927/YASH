@@ -1,0 +1,1 @@
+export const NotificationsCenter = () => <div>Notifications page - coming soon</div>;

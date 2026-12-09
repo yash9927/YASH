@@ -1,0 +1,1 @@
+export const PricingPage = () => <div>Pricing page - coming soon</div>;

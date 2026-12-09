@@ -1,0 +1,1 @@
+export const TriggerBlock = () => <div>TriggerBlock</div>;

@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: #063B82;
+  --color-primary-dark: #032A5C;
+  --color-accent: #ED1C2E;
+  --color-accent-dark: #C81020;
+  --color-background: #FFFFFF;
+  --color-surface: #F7F9FC;
+  --color-text: #10233F;
+  --color-text-muted: #5E6B7A;
+  --color-border: #DCE3EC;
+  --color-primary-rgb: 6 59 130;
+  --color-primary-dark-rgb: 3 42 92;
+  --color-accent-rgb: 237 28 46;
+  --color-accent-dark-rgb: 200 16 32;
+  --color-background-rgb: 255 255 255;
+  --color-surface-rgb: 247 249 252;
+  --color-text-rgb: 16 35 63;
+  --color-text-muted-rgb: 94 107 122;
+  --color-border-rgb: 220 227 236;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply font-body bg-white antialiased;
+    color: rgb(var(--color-text-rgb));
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading;
+  }
+}
+
+@layer utilities {
+  .animate-marquee {
+    width: max-content;
+    animation: marquee 40s linear infinite;
+  }
+  .animate-marquee:hover {
+    animation-play-state: paused;
+  }
+  .shadow-xl, .shadow-2xl {
+    box-shadow: 0 8px 24px rgb(var(--color-primary-rgb) / 0.08);
+  }
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}

@@ -1,0 +1,7 @@
+import PageHero from '../components/PageHero'
+import Seo from '../components/Seo'
+import InquiryForm from '../components/InquiryForm'
+import { PageTransition, Reveal } from '../components/Motion'
+import { candidateSteps } from '../data/companyData'
+
+export default function JobSeekers() { return <PageTransition><Seo title="Job Seekers | Star Eleven Hospitality" description="Share your profile for consideration against suitable manpower and hospitality employment opportunities." /><PageHero eyebrow="For job seekers" title="Take the next step toward a suitable role.">Share an accurate profile for review against available opportunities. Applying never guarantees employment.</PageHero><section className="section-pad"><div className="container-shell grid gap-10 lg:grid-cols-[.7fr_1.3fr]"><Reveal><h2 className="text-3xl">Your application journey</h2><ol className="mt-7 space-y-5">{candidateSteps.map((x,i)=><li key={x} className="flex gap-4"><span className="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-beige text-sm font-bold text-gold-dark">{i+1}</span><span className="pt-1 font-medium">{x}</span></li>)}</ol><div className="mt-8 rounded-2xl bg-beige p-5 text-sm leading-6 text-ink/75"><strong className="block text-ink">Important</strong>Employment depends on vacancies, eligibility, employer requirements, interviews and successful selection. Never include sensitive identity or banking information in the message.</div></Reveal><Reveal delay={.08}><InquiryForm type="candidate" /></Reveal></div></section></PageTransition> }

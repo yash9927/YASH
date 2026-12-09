@@ -1,0 +1,1 @@
+export const AnalyticsPage = () => <div>Analytics page - coming soon</div>;

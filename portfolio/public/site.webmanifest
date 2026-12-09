@@ -1,0 +1,16 @@
+{
+  "name": "Yash Pratap Singh — Frontend Developer Portfolio",
+  "short_name": "YPS Portfolio",
+  "description": "Portfolio of Yash Pratap Singh, a Frontend Developer working with React.js, JavaScript, and responsive web systems.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F4F2EC",
+  "theme_color": "#F4F2EC",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

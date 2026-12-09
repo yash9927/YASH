@@ -1,0 +1,7 @@
+import PageHero from '../components/PageHero'
+import Seo from '../components/Seo'
+import InquiryForm from '../components/InquiryForm'
+import { PageTransition, Reveal } from '../components/Motion'
+import { employerSteps } from '../data/companyData'
+
+export default function Employers() { return <PageTransition><Seo title="Request Manpower | Star Eleven Hospitality" description="Share your manpower requirements with Star Eleven Hospitality for review and candidate coordination." /><PageHero eyebrow="For employers" title="Tell us the people your operation needs.">Share role, headcount, workplace and timing information. The form is currently a safe demonstration and does not send or store data.</PageHero><section className="section-pad"><div className="container-shell grid gap-10 lg:grid-cols-[.7fr_1.3fr]"><Reveal><h2 className="text-3xl">What happens next</h2><ol className="mt-7 space-y-5">{employerSteps.map((x,i)=><li key={x} className="flex gap-4"><span className="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-beige text-sm font-bold text-gold-dark">{i+1}</span><span className="pt-1 font-medium">{x}</span></li>)}</ol><p className="mt-8 text-sm leading-6 text-slate">Candidate supply and deployment remain subject to requirement review, availability, candidate eligibility and agreed commercial terms.</p></Reveal><Reveal delay={.08}><InquiryForm type="employer" /></Reveal></div></section></PageTransition> }

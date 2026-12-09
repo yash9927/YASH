@@ -1,0 +1,1 @@
+export const AISettingsPage = () => <div>AI Settings page - coming soon</div>;
